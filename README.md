@@ -1,4 +1,4 @@
-<h1 align="center">👋 Umair Memon</h1>
+<h1 align="center">👋 Umair</h1>
 <h3 align="center">AI & Automation Developer</h3>
 
 <p align="center">
