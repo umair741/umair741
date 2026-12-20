@@ -1,80 +1,91 @@
-<h1 align="center">👋 Umair</h1>
-<h3 align="center">AI & Automation Developer</h3>
+# Umair Memon
+### AI & Automation Developer | Generative AI | Agentic AI
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/umairmemon38"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:umics38@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/umair741"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" /></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/umairmemon38) · [GitHub](https://github.com/umair741) · [Email](mailto:umics38@gmail.com)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=umair741&label=Profile%20Views&color=blue" />
-  <img src="https://img.shields.io/github/followers/umair741?label=Followers&style=social" />
-</p>
+---
 
-## 🧠 About Me
+## About Me
 
-I'm an AI & Automation Developer specializing in building intelligent agents, RAG pipelines, and workflow automation for real-world business use cases. I bridge modern LLM capabilities with practical, production-ready systems — from AI voice agents to WhatsApp automation and lead-enrichment pipelines.
+I am an AI & Automation Developer focused on designing and developing intelligent software systems using modern AI technologies and backend engineering.
 
-I help startups and businesses implement AI-driven automation, conversational agents, and data-enrichment workflows that save time and scale operations.
+My work involves building LLM-powered applications, retrieval-augmented generation (RAG) systems, multi-agent architectures, and workflow automation. I focus on connecting AI models with real-world data, APIs, and business processes to develop practical and reliable solutions.
 
-**Core Expertise:**
-- 🔗 n8n workflow automation & self-hosted deployments
-- 🤖 AI voice agents (Retell AI) for interviews, support, and booking flows
-- 💬 WhatsApp AI agents (Evolution API) with RAG-based memory
-- 🔍 RAG pipelines using Pinecone, Weaviate & LangChain/LangGraph
-- 🧠 LangGraph multi-agent workflows for complex reasoning
-- ⚙️ FastAPI backends & Python automation scripts
-- 📊 Lead enrichment & data pipelines (web scraping, validation, fuzzy matching)
-- 🧩 Google Gemini & OpenAI API integrations
+I have experience working across the AI application stack, from data processing and retrieval pipelines to API development, agent orchestration, and third-party integrations.
 
-## 🚀 Current Focus
+**Areas of Focus**
+- Generative AI and LLM-powered applications
+- Agentic AI and multi-agent systems
+- Retrieval-Augmented Generation (RAG)
+- AI voice and conversational applications
+- Workflow and business process automation
+- Python backend development and API integrations
 
-- 🛠️ Production AI voice agents (Retell AI + FastAPI + Pinecone RAG)
-- 📇 Lead enrichment automation (company data scraping, contact validation, confidence scoring)
-- 🔁 n8n + LangGraph pipelines for multi-step agentic workflows
-- 🎓 Applying to research-based Master's programs while building freelance AI/automation projects
+## Current Work
 
-## 🧰 Tech Stack
+- Developing AI voice applications with conversational capabilities and knowledge retrieval.
+- Building multi-agent workflows using LangGraph and n8n.
+- Developing RAG applications with vector databases and retrieval optimization.
+- Creating automated data enrichment pipelines for research, extraction, and validation.
+- Exploring scalable architectures for AI-powered applications.
 
-**Languages & Tools:**  
-<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Markdown-000000?logo=markdown&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" />
+## Technical Skills
 
-**Automation & Backend:**  
-<img src="https://img.shields.io/badge/n8n-FF3C00?logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" />
+**Programming Languages**
+- Python
+- JavaScript
+- SQL
 
-**AI / LLM Frameworks:**  
-<img src="https://img.shields.io/badge/LangChain-764ABC?logo=data&logoColor=white" />
-<img src="https://img.shields.io/badge/LangGraph-000000?logo=data&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Retell_AI-1a1a1a?logo=data&logoColor=white" />
+**AI & LLM Development**
+- LangChain
+- LangGraph
+- OpenAI API
+- Google Gemini
+- Retrieval-Augmented Generation
+- AI Agents and Multi-Agent Systems
 
-**Vector DBs & Data:**  
-<img src="https://img.shields.io/badge/Pinecone-000000?logo=data&logoColor=white" />
-<img src="https://img.shields.io/badge/Weaviate-00C58E?logo=data&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white" />
+**Automation & Integrations**
+- n8n
+- Zapier
+- Retell AI
+- Evolution API
+- WhatsApp API Integrations
 
-**Messaging & Integrations:**  
-<img src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white" />
-<img src="https://img.shields.io/badge/Evolution_API-1a1a1a?logo=data&logoColor=white" />
+**Backend Development**
+- FastAPI
+- Flask
+- REST APIs
+- PostgreSQL
+- JWT Authentication
 
-## 🎯 Learning Goals
+**Vector Databases & Data Processing**
+- Pinecone
+- Weaviate
+- ChromaDB
+- FAISS
+- Pandas
 
-- ✅ Deepen LangGraph multi-agent orchestration for production systems
-- ✅ Expand RAG applications with hybrid search & re-ranking
-- ✅ Explore open-source LLMs (Llama 3, Mistral) for cost-efficient deployments
-- ✅ Pursue graduate research in applied AI systems
+**Tools & Infrastructure**
+- Git
+- GitHub
+- Docker
+- Hugging Face
 
-## 🌟 Why Work With Me?
+## Areas of Interest
 
-I combine hands-on AI engineering with practical automation experience — building systems that actually ship and solve real business problems, not just proofs of concept. From voice agents to WhatsApp bots to lead-enrichment pipelines, I focus on reliable, deployable solutions.
+- Applied Artificial Intelligence
+- Generative AI and Large Language Models
+- Agentic Systems and Autonomous Workflows
+- Machine Learning and Intelligent Applications
+- Information Retrieval and RAG Architectures
+- AI-driven Software Automation
 
-> "Innovation happens when intelligence meets creativity."
+## Professional Interests
 
-<p align="center">⭐ <i>If you enjoy my work, follow me and explore my repos!</i> ⭐</p>
+I am interested in developing AI-powered products and software systems that address practical problems. I particularly enjoy working on applications where language models, structured data, backend services, and automation come together to create useful solutions.
+
+I am open to collaborating on AI development, intelligent automation, and backend engineering projects.
+
+---
+
+*Building practical software with AI, data, and automation.*
